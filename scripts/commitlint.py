@@ -27,7 +27,7 @@ Rules enforced:
   of the description are accepted — the lowercase rule only rejects a
   leading *sentence-case* word like ``Add ...``.)
 - ``Merge ...`` and ``Revert ...`` headers pass untouched (git-generated).
-- A ``HACKATHON:`` / ``POST HACKATHON:`` prefix passes with a deprecation
+- A ``project-sprint:`` / ``POST project-sprint:`` prefix passes with a deprecation
   warning on stderr: the prefix predates the Conventional Commits gate
   and is grandfathered, not banned — new commits should not use it.
 
@@ -68,7 +68,7 @@ _HEADER = re.compile(
     r": (?P<description>.+)$"
 )
 _SCOPE = re.compile(r"^[a-z0-9][a-z0-9_./-]*$")
-_LEGACY_PREFIX = re.compile(r"^(?:POST\s+HACKATHON|HACKATHON)\s*:\s*", re.IGNORECASE)
+_LEGACY_PREFIX = re.compile(r"^(?:POST\s+project-sprint|project-sprint)\s*:\s*", re.IGNORECASE)
 _MERGE_OR_REVERT = re.compile(r"^(?:Merge|Revert)\b", re.IGNORECASE)
 _MAX_HEADER_LENGTH = 100
 # Leading tokens the lowercase-description rule must not flag: filenames in
@@ -103,7 +103,7 @@ def check_subject(header: str) -> list[str]:
     legacy = _LEGACY_PREFIX.match(header)
     if legacy:
         print(
-            "commitlint: warning: 'HACKATHON:'/'POST HACKATHON:' prefix is "
+            "commitlint: warning: 'project-sprint:'/'POST project-sprint:' prefix is "
             "deprecated; prefer a plain Conventional Commits header.",
             file=sys.stderr,
         )

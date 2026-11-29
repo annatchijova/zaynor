@@ -199,7 +199,7 @@ Codex re-confirma independientemente el mismo diagnóstico que el round 5
 ningún caller productivo abusa hoy del parámetro, pero el contrato sigue
 sin ligar la aprobación a identidad/alcance/caso. Ya está marcado
 explícitamente como deuda de seguridad por instrucción directa de Anna
-("no lo frenaría el hackathon por esto, pero lo marcaría explícitamente
+("no lo frenaría el project-sprint por esto, pero lo marcaría explícitamente
 como deuda de seguridad"). Sin cambios en esta ronda.
 
 ### RT-06 — D3FEND `HIGH_CONFIDENCE` sin trazabilidad — CONFIRMADO

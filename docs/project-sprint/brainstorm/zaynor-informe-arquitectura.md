@@ -647,7 +647,7 @@ zaynor/
 | Hash se presenta como verdad | Marketing de "evidencia sellada" | Objeción técnica inmediata | Disclaimer fijo y evitar "proof of truth" |
 | ANNACONDA/VIGÍA consumen el proyecto | Integración de contratos amplios | No hay demo | Reusar solo 2–3 mecanismos pequeños |
 | OpenHands consume integración | SDK/event model/deps | Menos tiempo para tests | Fuera de P0 |
-| UI consume el hackathon | Dashboard antes del motor | Prototipo vacío | Terminal/TUI primero |
+| UI consume el project-sprint | Dashboard antes del motor | Prototipo vacío | Terminal/TUI primero |
 
 ### Resultado de la falsificación
 
@@ -738,7 +738,7 @@ OWASP advierte que los agentes amplían los efectos de prompt injection cuando p
 
 **¿Cómo resiste prompt injection?** El texto adversarial permanece en un campo de evidencia sin autoridad; no puede añadir tools, ampliar permisos ni promover findings. Un detector puede señalarlo, pero el enforcement no depende de detectarlo.
 
-**¿Qué podría adoptarse realmente después?** Sustituir el replay por conectores autorizados, conservar la frontera de caso y añadir parsers de evidencia de forma incremental. La adopción futura no exige demostrar esas integraciones en la hackathon.
+**¿Qué podría adoptarse realmente después?** Sustituir el replay por conectores autorizados, conservar la frontera de caso y añadir parsers de evidencia de forma incremental. La adopción futura no exige demostrar esas integraciones en la project-sprint.
 
 ## Decisión final
 
@@ -751,11 +751,11 @@ El éxito no consiste en detectar perfectamente un ataque ni en probar una verda
 ## References
 
 The original document included numbered footnote references to external sources
-(hackathon PDFs, NIST publications, OWASP guides, GitHub repositories, and
+(project-sprint PDFs, NIST publications, OWASP guides, GitHub repositories, and
 books). Full citation list with links available in the original uploaded file;
 omitted here as the direct-download S3 links have expired signatures. Key
-sources cited: `Hackathon_CyberAr_2026_Desafios.pdf`,
-`reglamento-hackathon-cyberar-2026.pdf`, HolmesGPT/holmesgpt (GitHub), VIGÍA
+sources cited: `project-sprint_CyberAr_2026_Desafios.pdf`,
+`reglamento-project-sprint-cyberar-2026.pdf`, HolmesGPT/holmesgpt (GitHub), VIGÍA
 architecture pages (annatchijova.github.io/vigia), keephq/keep (GitHub),
 coroot/coroot (GitHub), OWASP LLM01 Prompt Injection, OWASP AI Agent Security
 Cheat Sheet, NIST SP 800-86, *Intelligence-Driven Incident Response* (2nd ed.,

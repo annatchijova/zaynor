@@ -1,9 +1,9 @@
-# HACKATHON CYBER.AR 2026 — Bases técnicas y desafíos
+# project-sprint CYBER.AR 2026 — Bases técnicas y desafíos
 
-> Source: `Hackathon_CyberAr_2026_Desafios.pdf` ("Ficha Técnica Oficial").
+> Source: `project-sprint_CyberAr_2026_Desafios.pdf` ("Ficha Técnica Oficial").
 > Verbatim transcription kept in Spanish (original language of the official
 > challenge bases) for fidelity to the source document. This is reference
-> material for the team working on the hackathon project, not
+> material for the team working on the project-sprint project, not
 > repository-authored documentation.
 >
 > **Equipo `zaynor`: elegimos el Eje 2 — Inteligencia artificial para la
@@ -11,11 +11,11 @@
 
 "La Ciberdefensa necesita de todos"
 
-Bases técnicas del Hackathon Nacional de Ciberdefensa
+Bases técnicas del project-sprint Nacional de Ciberdefensa
 
 ## Marco general
 
-El Hackathon Nacional de Ciberdefensa CYBER.AR 2026 se estructura en tres ejes
+El project-sprint Nacional de Ciberdefensa CYBER.AR 2026 se estructura en tres ejes
 temáticos. Cada equipo deberá seleccionar un eje y definir, dentro de él, un
 problema concreto, su alcance y la solución que desarrollará durante las
 **48 horas**.
@@ -114,7 +114,7 @@ ante incidentes.
 ### Objetivo
 
 Desarrollar herramientas, simuladores o ejercicios que puedan continuar
-utilizándose y ampliándose después del hackathon para la capacitación del
+utilizándose y ampliándose después del project-sprint para la capacitación del
 personal.
 
 ### Posibles líneas de proyecto
@@ -168,10 +168,10 @@ deberán organizarse dentro del tiempo asignado.
 
 Los equipos deberán justificar la **relevancia del problema elegido para el
 entorno de la soberanía y ciberdefensa** y explicar de qué manera la solución
-podría integrarse, mantenerse y ampliarse después del hackathon. La
+podría integrarse, mantenerse y ampliarse después del project-sprint. La
 organización podrá ajustar o complementar los recursos provistos sin
 modificar el propósito general de cada eje.
 
 ---
 
-*Hackathon CyberAr 2026 – Casos de Ciberdefensa | Ficha Técnica Oficial*
+*project-sprint CyberAr 2026 – Casos de Ciberdefensa | Ficha Técnica Oficial*

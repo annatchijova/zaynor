@@ -3,7 +3,7 @@
 vigia/core/execution_logger.py
 
 Logger estructurado JSONL para Agent Execution Logs.
-Entregable obligatorio del SANS Find Evil! Hackathon 2026.
+Entregable obligatorio del SANS Find Evil! project-sprint 2026.
 
 Cada evento registra:
   timestamp UTC ISO 8601, phase (IR), peirce_layer,

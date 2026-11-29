@@ -24,7 +24,7 @@ def test_ollama_host_rejects_a_remote_url():
     """Red-team round 7 (RT-05, per Codex's fuller report): before this
     fix, `VigiaMCPConfig.ollama_host` had no validation at all, unlike
     `agents/ollama_client.py`'s `OllamaClient`, which already enforces the
-    hackathon's local-only-AI rule for the same kind of value.
+    project-sprint's local-only-AI rule for the same kind of value.
     """
     with pytest.raises(VigiaMCPError, match="local-only"):
         _config(ollama_host="https://example.invalid")
@@ -41,7 +41,7 @@ def test_extra_env_cannot_override_the_local_only_backend():
     """Confirmed by induction: before this fix, `extra_env` applied last
     and unconditionally, so a caller passing `extra_env` could silently
     repoint `VIGIA_LLM_BACKEND` at any non-Ollama value, or reintroduce a
-    stripped cloud credential — defeating the hackathon's local-only-AI
+    stripped cloud credential — defeating the project-sprint's local-only-AI
     guarantee this same class already documents enforcing for
     `OllamaClient`. The check protects the KEY name, not any specific
     value, so what a caller would have set it to is irrelevant here.

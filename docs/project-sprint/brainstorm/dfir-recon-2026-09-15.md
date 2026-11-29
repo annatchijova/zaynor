@@ -1,8 +1,8 @@
-> Source: `hackathon_dfir_recon_2026-09-15.md` (external recon output, brainstorming
+> Source: `project-sprint_dfir_recon_2026-09-15.md` (external recon output, brainstorming
 > input for the Zaynor architecture). Kept verbatim in English as source material
 > for the team's brainstorming process, not repository-authored documentation.
 
-# Reconnaissance Report: Local-AI DFIR Hackathon Project
+# Reconnaissance Report: Local-AI DFIR project-sprint Project
 
 ## A. Challenge Interpretation
 
@@ -212,7 +212,7 @@ Full recommendation: **DO NOT USE OpenHands.** Python ≥3.12 pin, LiteLLM depen
 - **Easiest way the AI hallucinates:** it asserts "confirmed" or invents an evidence citation not actually returned by a tool call — mitigated by the hallucination-guard-style check (ANNACONDA pattern) matching narrative claims against actual tool observations before rendering.
 - **Easiest way untrusted evidence manipulates it:** if the ticket-comment's injected instruction is ever concatenated into the system/control channel instead of staying in an evidence-content message — this is a wiring bug, not a model-alignment problem; guard it structurally (tool observations always wrapped as clearly-marked untrusted content, never string-formatted into the system prompt).
 - **Easiest way to overclaim:** letting the LLM's proposed hypothesis silently become the rendered "verdict" without passing through the corroboration gate — mitigate by making the ledger the only thing the renderer reads, never the raw LLM output.
-- **Component most likely to consume the hackathon:** trying to build a general timeline/fracture engine (VIGÍA-style CAIE) instead of the one hand-coded rule this fixture needs — resist that; it doesn't exist in VIGÍA either, and a general one isn't required for one incident.
+- **Component most likely to consume the project-sprint:** trying to build a general timeline/fracture engine (VIGÍA-style CAIE) instead of the one hand-coded rule this fixture needs — resist that; it doesn't exist in VIGÍA either, and a general one isn't required for one incident.
 - **OpenHands:** confirmed not worth it — costs a Python version pin, a matched-package dependency, and either Docker or an unsandboxed `LocalWorkspace`, for a general coding-agent loop this project doesn't need; a hand-rolled ~300-line Ollama tool loop is both simpler and gives a deterministic (not LLM-self-reported) read-only guarantee.
 
 **Net verdict:** the architecture survives — it's small (7 components, mostly new code, three adapted/reused mechanisms), the reuse candidates are genuinely low-cost (path confinement, canonicalizer, hallucination guard, chain of custody), and nothing in P0 depends on infrastructure beyond a local Ollama instance and flat files.

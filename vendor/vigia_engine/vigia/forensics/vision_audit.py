@@ -7,7 +7,7 @@ Detects intentionality dissonance in images and scanned documents:
 whether a visual artifact looks official but carries structural markers
 of fabrication (cut-paste, digital collage, pasted seals).
 
-FORENSIC GRADE ENHANCEMENTS (Kimi P1-10, SANS Hackathon 2026):
+FORENSIC GRADE ENHANCEMENTS (Kimi P1-10, SANS project-sprint 2026):
 * Digital Perfection Detection: Local variance analysis to detect resolution
   discrepancies between document elements (seals, signatures vs background).
 * CAIE Integration: Automatic injection of DOCUMENT_FORGERY fractures into

@@ -1,8 +1,8 @@
-# HACKATHON CyberAr 2026 — Reglamento General
+# project-sprint CyberAr 2026 — Reglamento General
 
-> Source: `reglamento-hackathon-cyberar-2026.pdf`. Verbatim transcription kept in
+> Source: `reglamento-project-sprint-cyberar-2026.pdf`. Verbatim transcription kept in
 > Spanish (original language of the official rules) for fidelity to the source
-> document. This is reference material for the team working on the hackathon
+> document. This is reference material for the team working on the project-sprint
 > project, not repository-authored documentation.
 
 Maratón de innovación aplicada a la Ciberdefensa, la Ciberseguridad y la
@@ -10,7 +10,7 @@ Seguridad de la Información.
 
 ## 1. Introducción
 
-Hackathon CyberAr 2026 es una actividad de extensión y vinculación con el medio,
+project-sprint CyberAr 2026 es una actividad de extensión y vinculación con el medio,
 organizada por la carrera Ingeniería en Informática de la Facultad de Ingeniería
 del Ejército (FIE), Universidad de la Defensa Nacional (UNDEF), en el marco del
 I Congreso de Ciberdefensa (Cyber.Ar). Su propósito es reunir estudiantes,
@@ -25,7 +25,7 @@ inscripción o participación implica su aceptación integral.
 
 Se presentarán proyectos que intentan resolver una misión específica dada por
 el comité organizador. Los detalles de cada caso se publicarán en los canales
-de comunicación del Congreso Cyber.Ar, destinados al Hackathon.
+de comunicación del Congreso Cyber.Ar, destinados al project-sprint.
 
 ## 2. Objetivos
 
@@ -51,16 +51,16 @@ de comunicación del Congreso Cyber.Ar, destinados al Hackathon.
 ## 4. Organización
 
 - **Organizador:** FIE–UNDEF, a través de la carrera Ingeniería en Informática,
-  el Comité Organizador del Hackathon y del I Congreso de Ciberdefensa –
+  el Comité Organizador del project-sprint y del I Congreso de Ciberdefensa –
   Argentina 2026 (CyberAr).
 - **Director:** Prof. Lic. Mgter. Adrián H. Tozzi, quien dirige el evento,
   propone su alcance, coordina decisiones y representa la actividad.
-- **Equipo Hackathon CyberAr 2026:** Docentes de Ingeniería en Informática
+- **Equipo project-sprint CyberAr 2026:** Docentes de Ingeniería en Informática
   relacionados con Estructuras de Datos y Algoritmos, Programación, Bases de
   Datos y los Laboratorios de Criptografía y Software Seguro / Redes y
   Ciberseguridad, más expertos externos que se incorporen por propuesta del
   equipo. Colaborador especial — Estudiante de 5to Año, Ignacio Becerra:
-  transferirá su experiencia de participación en otras hackathons al equipo,
+  transferirá su experiencia de participación en otras project-sprints al equipo,
   difundirá la actividad en redes afines y colaborará con la Dirección.
 - **Mentores:** Orientan sin desarrollar la solución por los equipos.
 - **Facilitadores:** Conducen la dinámica y administran los tiempos.
@@ -87,7 +87,7 @@ según aprobación del equipo.
 
 ## 6. Alcance
 
-El Equipo Hackathon definirá y publicará la plataforma, los materiales y los
+El Equipo project-sprint definirá y publicará la plataforma, los materiales y los
 desafíos. Se prevé trabajar con **tres casos, uno por día**, sin perjuicio de
 que el Comité pueda aprobar un único caso integrador o más de tres. Los casos
 podrán derivarse de **proyectos** de los Laboratorios **FIE/ICFFAA** o ser
@@ -241,7 +241,7 @@ este reglamento puede implicar exclusión.
 
 La inscripción deberá incluir datos de contacto, LinkedIn, X, integrantes,
 institución —si correspondiera— lugar de estudio/trabajo, experiencia
-relevante, participación anterior de un Hackathon, nivel de experiencia en
+relevante, participación anterior de un project-sprint, nivel de experiencia en
 Cyber, motivo de participación, aceptación del reglamento y autorizaciones. La
 convocatoria informará fechas de cierre, requisitos técnicos y canal oficial.
 Las comunicaciones se realizarán por los medios publicados por la FIE–UNDEF y

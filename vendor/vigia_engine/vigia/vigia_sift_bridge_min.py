@@ -1754,7 +1754,7 @@ async def validate_and_correct_analysis(
 ) -> dict:
     """
     Agent reviews its own analysis looking for Peircean fallacies.
-    Implements the self-correction requirement of the SANS hackathon.
+    Implements the self-correction requirement of the SANS project-sprint.
 
     Checks for:
     1. PREMATURE ABDUCTION: skipped Firstness, jumped to conclusions

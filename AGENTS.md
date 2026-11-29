@@ -17,9 +17,9 @@ ZAYNOR specifically is and how its architecture constrains a change.
 contract and VIGÍA's Peircean reasoning protocol; it cannot override the
 repository contracts.
 
-## Hackathon context
+## project-sprint context
 
-ZAYNOR is being built for **Hackathon CyberAr 2026** (I Congreso de
+ZAYNOR is being built for **project-sprint CyberAr 2026** (I Congreso de
 Ciberdefensa, FIE-UNDEF, 16-18 September 2026). The team selected **Eje 2 —
 Inteligencia artificial para la defensa de redes e infraestructura**: build
 AI-based tooling that detects, prioritizes, and responds to attacks, runs
@@ -30,9 +30,9 @@ data is allowed; no testing against real systems. Deliverable is source code
 jury questions — that time budget is why the architecture below is
 deliberately small (§ "Scope: the hybrid pipeline").
 
-Source material, in `docs/hackathon/`:
+Source material, in `docs/project-sprint/`:
 
-- `reglamento-hackathon-cyberar-2026.md` — general rules (teams, deliverables,
+- `reglamento-project-sprint-cyberar-2026.md` — general rules (teams, deliverables,
   evaluation rubric, IP, conduct).
 - `desafios-cyberar-2026.md` — the three challenge tracks (Ejes) and the
   common conditions; Eje 2 is the one this repo targets.
@@ -148,7 +148,7 @@ different system's job, upstream of ZAYNOR's input.
 ## 0. Language and scope
 
 - **Code, tests, comments, docstrings, commit messages, PR titles/
-  descriptions: English, always — no exceptions for a hackathon deadline,
+  descriptions: English, always — no exceptions for a project-sprint deadline,
   no exceptions because a teammate is more comfortable writing Spanish
   inline.** If you find a non-English identifier, string constant, or
   comment in application code (not user-facing demo strings), that's a
@@ -227,7 +227,7 @@ VIGÍA is an existing engine, not a design document to be reimplemented.
 
 - If a required deterministic capability already exists in VIGÍA with
   suitable semantics, integrate it through an explicit adapter. Do not
-  create "VIGÍA-inspired", "minimal", "simplified", or "hackathon-sized"
+  create "VIGÍA-inspired", "minimal", "simplified", or "project-sprint-sized"
   replacements merely because a local reimplementation looks easier in the
   moment.
 - A reimplementation requires a documented reason in the PR description

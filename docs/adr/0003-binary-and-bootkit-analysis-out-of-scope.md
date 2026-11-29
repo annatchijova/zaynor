@@ -29,7 +29,7 @@ class of work that usually needs one of:
   even gestures at it, and building a real one — isolation, snapshot/
   revert, network containment, safe cleanup — is a multi-week
   infrastructure project on its own, not a feature added to an existing
-  read-only forensic tool under a hackathon deadline.
+  read-only forensic tool under a project-sprint deadline.
 - **Deep static analysis / reverse engineering**: disassembly, control-
   flow analysis, unpacking. This is a different engineering domain from
   VIGÍA's Peircean/CAIE evidence-scoring model (which reasons over
@@ -40,7 +40,7 @@ class of work that usually needs one of:
 ## Decision
 
 Binary disassembly and bootkit dynamic/behavioral analysis do **not**
-go into ZAYNOR for this hackathon. This is a joint call (Anna + Claude),
+go into ZAYNOR for this project-sprint. This is a joint call (Anna + Claude),
 made explicitly rather than left as an unspoken "no."
 
 What *is* welcome, and fits the existing shape without inventing a new

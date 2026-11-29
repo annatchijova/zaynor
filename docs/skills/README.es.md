@@ -157,4 +157,4 @@ cuerpo siempre cargado.
 
 ## Relacionado
 
-- [vigia-intent-analysis](https://github.com/annatchijova/vigia-intent-analysis) — Motor de análisis forense de intención VIGÍA (SANS FIND EVIL Hackathon 2026). Estas skills codifican sus invariantes de ingeniería.
+- [vigia-intent-analysis](https://github.com/annatchijova/vigia-intent-analysis) — Motor de análisis forense de intención VIGÍA (SANS FIND EVIL project-sprint 2026). Estas skills codifican sus invariantes de ingeniería.

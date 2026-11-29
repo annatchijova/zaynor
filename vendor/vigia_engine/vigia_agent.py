@@ -6,7 +6,7 @@
 #
 # VIGÍA Autonomous Forensic Agent
 # ================================
-# Agentic loop for SANS FIND EVIL Hackathon 2026.
+# Agentic loop for SANS FIND EVIL project-sprint 2026.
 #
 # Architecture: Custom MCP Server pattern (architectural guardrails, not prompt-based).
 # Self-correction (reachable, dormant on the current corpus — B-224, L-069,
@@ -2139,7 +2139,7 @@ def _validate_agent_output_path(
 def main() -> None:
     _warn_missing_critical_deps()
     parser = argparse.ArgumentParser(
-        description="VIGÍA Autonomous Forensic Agent — SANS FIND EVIL Hackathon 2026",
+        description="VIGÍA Autonomous Forensic Agent — SANS FIND EVIL project-sprint 2026",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:

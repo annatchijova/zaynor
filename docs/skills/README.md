@@ -156,7 +156,7 @@ helpers or long reference material do not belong in the always-loaded body.
 
 ## Related
 
-- [vigia-intent-analysis](https://github.com/annatchijova/vigia-intent-analysis) — VIGÍA forensic intent analysis engine (SANS FIND EVIL Hackathon 2026). These skills encode its engineering invariants.
+- [vigia-intent-analysis](https://github.com/annatchijova/vigia-intent-analysis) — VIGÍA forensic intent analysis engine (SANS FIND EVIL project-sprint 2026). These skills encode its engineering invariants.
 
 ---
 

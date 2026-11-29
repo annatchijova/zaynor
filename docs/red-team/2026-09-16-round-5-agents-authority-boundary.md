@@ -92,7 +92,7 @@ diseño de nombres — no hay bypass de capability, el `DERIVE` scoping a
 ### R5-2 — `human_approved: bool` es una aprobación sin identidad
 
 **Severity:** Low, documentado explícitamente como deuda de seguridad
-por instrucción directa de Anna ("no frenaría el hackathon por esto,
+por instrucción directa de Anna ("no frenaría el project-sprint por esto,
 pero lo marcaría explícitamente como deuda de seguridad") **Epistemic
 level:** CODE FACT **Bucket:** threat-model assumption / hygiene — no
 hay una vulnerabilidad explotable *hoy* porque no existe todavía un
@@ -305,7 +305,7 @@ agente decide el veredicto", exactamente lo que AGENTS.md prohíbe.
 
 ## Recommendations (fuera de alcance de este cambio — sólo registro)
 
-- Implementar `ApprovalGrant` sellado (R5-2) cuando el hackathon lo
+- Implementar `ApprovalGrant` sellado (R5-2) cuando el project-sprint lo
   permita — campos ya especificados en el hallazgo R5-2 de esta ronda y
   en la crítica original de Anna.
 - Al portar `mission.py`/autonomy desde ANNACONDA, verificar que ningún

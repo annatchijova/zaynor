@@ -2,7 +2,7 @@
 > input for the Zaynor architecture). Kept verbatim in Spanish as source material
 > for the team's brainstorming process, not repository-authored documentation.
 
-# Zaynor — investigación corregida del alcance híbrido, arquitectura y preparación para el hackathon
+# Zaynor — investigación corregida del alcance híbrido, arquitectura y preparación para el project-sprint
 
 ## Dictamen ejecutivo
 
@@ -12,7 +12,7 @@ La corrección que hizo tu equipo es **sustancialmente mejor que la arquitectura
 
 Las etapas de telemetría, detección y correlación funcionan como un **front-end pequeño, determinista y demostrable**. Las etapas posteriores funcionan como un **motor de investigación forense asistido por un LLM local**, cuyo resultado no adquiere autoridad hasta pasar por una capa determinista de corroboración. Esa estructura encaja mucho mejor con el Eje 2, porque el desafío exige explícitamente **detectar, priorizar y responder**, ejecutar la IA en infraestructura propia y resistir intentos de manipulación; además, solo permite datos simulados o públicos y exige una demostración funcional.
 
-También encaja mejor con los criterios generales del hackathon: relevancia, innovación, impacto, viabilidad, seguridad/privacidad y calidad demostrable del prototipo. El reglamento exige además arquitectura, instrucciones, modelo de amenazas, riesgos, controles, limitaciones y pruebas reproducibles. Por tanto, el hecho de que Zaynor pueda demostrar de manera visible **alerta → incidente → investigación → evidencia → finding → postmortem** es una ventaja competitiva considerable frente a presentar simplemente un chatbot sobre archivos de logs.
+También encaja mejor con los criterios generales del project-sprint: relevancia, innovación, impacto, viabilidad, seguridad/privacidad y calidad demostrable del prototipo. El reglamento exige además arquitectura, instrucciones, modelo de amenazas, riesgos, controles, limitaciones y pruebas reproducibles. Por tanto, el hecho de que Zaynor pueda demostrar de manera visible **alerta → incidente → investigación → evidencia → finding → postmortem** es una ventaja competitiva considerable frente a presentar simplemente un chatbot sobre archivos de logs.
 
 Sin embargo, la arquitectura corregida todavía contiene **tres defectos conceptuales importantes** que conviene reparar antes de congelar el diseño:
 
@@ -27,7 +27,7 @@ Mi evaluación global sería:
 | Alineación con Eje 2 | **Muy alta** |
 | Demostrabilidad en tres minutos | **Alta**, si se limita a un escenario |
 | Innovación | **Alta** por la separación LLM / verdad |
-| Factibilidad en hackathon | **Alta** si se mantiene monolítica y pequeña |
+| Factibilidad en project-sprint | **Alta** si se mantiene monolítica y pequeña |
 | Seguridad conceptual | **Muy alta** si se implementa la frontera determinista |
 | Riesgo principal | Scope creep: intentar construir mini-SIEM + agente + DFIR + UI al mismo tiempo |
 | Diferenciador que debe venderse | **“AI investigates; deterministic evidence decides.”** |
@@ -107,7 +107,7 @@ El pipeline de Zaynor debería quedar formalmente así:
 
 ### El frente ligero
 
-Para la etapa de telemetría, **no construiría OpenTelemetry Collector, eBPF, Kafka, Redis ni una base temporal**. OpenTelemetry ofrece un modelo estable de logs y herramientas de generación de telemetría, pero para un hackathon esas piezas introducen infraestructura que no aporta al diferencial de Zaynor. Conviene tomar únicamente la idea de un evento estructurado común y reproducir un JSONL a velocidad artificial. La especificación de logs de OpenTelemetry demuestra precisamente el valor de normalizar timestamps, severidad, cuerpo, atributos y contexto bajo un modelo común.
+Para la etapa de telemetría, **no construiría OpenTelemetry Collector, eBPF, Kafka, Redis ni una base temporal**. OpenTelemetry ofrece un modelo estable de logs y herramientas de generación de telemetría, pero para un project-sprint esas piezas introducen infraestructura que no aporta al diferencial de Zaynor. Conviene tomar únicamente la idea de un evento estructurado común y reproducir un JSONL a velocidad artificial. La especificación de logs de OpenTelemetry demuestra precisamente el valor de normalizar timestamps, severidad, cuerpo, atributos y contexto bajo un modelo común.
 
 Algo tan pequeño como esto basta:
 
@@ -139,7 +139,7 @@ o en español:
 
 > **Replay determinista de telemetría sintética en tiempo aparente.**
 
-Eso convierte una posible objeción del jurado en una demostración de honestidad arquitectónica y, además, se alinea exactamente con las reglas: el hackathon permite datos simulados y prohíbe pruebas sobre sistemas reales.
+Eso convierte una posible objeción del jurado en una demostración de honestidad arquitectónica y, además, se alinea exactamente con las reglas: el project-sprint permite datos simulados y prohíbe pruebas sobre sistemas reales.
 
 ### Detección sin hacer un SIEM
 
@@ -205,7 +205,7 @@ Esta separación parece un detalle menor, pero evita una gran cantidad de errore
 
 Keep sí utiliza infraestructura CEL en diferentes partes de su motor y código de reglas; su repositorio actual contiene integración con `celpy` y un rules engine basado en CEL.
 
-Pero **yo no introduciría CEL en Zaynor durante el hackathon salvo que alguien del equipo ya lo domine**.
+Pero **yo no introduciría CEL en Zaynor durante el project-sprint salvo que alguien del equipo ya lo domine**.
 
 CEL está diseñado justamente como un lenguaje pequeño, seguro, sin mutación y no Turing-completo para evaluar expresiones, lo que lo convierte en una referencia conceptual excelente. Pero el desafío no evalúa que hayan implementado un DSL sofisticado.
 
@@ -398,7 +398,7 @@ delete_file()
 kubectl()
 ```
 
-para el prototipo del hackathon.
+para el prototipo del project-sprint.
 
 Ese límite no empobrece Zaynor. **Es uno de sus principales argumentos de seguridad.**
 
@@ -656,7 +656,7 @@ Esto además satisface directamente uno de los entregables obligatorios del regl
 
 La base actual de HolmesGPT contiene mecanismos sofisticados de aprobación de tools, tokens firmados y protecciones relacionadas con ejecución de herramientas; el propio repositorio contiene regresiones y mitigaciones vinculadas a un advisory de seguridad relacionado con falsificación de aprobaciones de herramientas.
 
-La lección para un hackathon no es “reimplementar toda esa seguridad”.
+La lección para un project-sprint no es “reimplementar toda esa seguridad”.
 
 Es la inversa:
 
@@ -823,7 +823,7 @@ NOT EXECUTED BY ZAYNOR
 
 ANNACONDA ofrece una referencia muy buena para este patrón en su exportación Sigma: las reglas salen después de un verdict ya sellado, no intervienen en él; la generación es determinista y las reglas se marcan como `experimental`, con revisión humana antes de despliegue.
 
-La especificación Sigma mantiene precisamente el concepto de estado de reglas, incluyendo estados experimentales, por lo que este tipo de output puede convertirse después del hackathon en una extensión bastante natural.
+La especificación Sigma mantiene precisamente el concepto de estado de reglas, incluyendo estados experimentales, por lo que este tipo de output puede convertirse después del project-sprint en una extensión bastante natural.
 
 Mi recomendación para las 48 horas, sin embargo, es **no implementar generación Sigma salvo que todo lo demás ya esté terminado**.
 
@@ -855,7 +855,7 @@ No construiría Kafka.
 
 No construiría una vector database.
 
-La arquitectura del hackathon debería poder ejecutarse, conceptualmente, como:
+La arquitectura del project-sprint debería poder ejecutarse, conceptualmente, como:
 
 ```bash
 python -m zaynor demo fixtures/scenario_01/
@@ -1026,7 +1026,7 @@ El objetivo del Red Team en Zaynor no debería ser aprender veinte técnicas de 
 
 **Practical Purple Teaming** es superior para ese objetivo inmediato porque integra explícitamente emulación de adversarios, telemetría y mejora defensiva.
 
-Después del hackathon, libros como *Evading EDR* son útiles para comprender cómo un adversario intenta degradar precisamente las fuentes que un detector considera confiables; para las 48 horas actuales, sin embargo, su retorno marginal es menor que dominar DFIR, correlación y provenance.
+Después del project-sprint, libros como *Evading EDR* son útiles para comprender cómo un adversario intenta degradar precisamente las fuentes que un detector considera confiables; para las 48 horas actuales, sin embargo, su retorno marginal es menor que dominar DFIR, correlación y provenance.
 
 ### Papers que sí vale la pena leer
 

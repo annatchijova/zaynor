@@ -110,7 +110,7 @@ the git log; this file curates it.
 
 First tagged release: everything on `main` up to and including the
 red-team round 18 audit report. The project has no earlier tags; this
-release baselines the post-hackathon tree as `0.1.0` (pre-1.0 API:
+release baselines the post-project-sprint tree as `0.1.0` (pre-1.0 API:
 `MINOR`/`PATCH` discipline applies, `MAJOR` stays `0` until the sealed
 contracts stabilize).
 

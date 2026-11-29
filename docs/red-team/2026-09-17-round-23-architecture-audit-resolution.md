@@ -41,7 +41,7 @@ Dos cambios independientes en `authority_seal.py`/`schemas.py`:
    de la misma "seal mismatch" que produce un tamper real.
 
 Sin ADR de migración: no hay sellos reales en producción que preservar
-(hackathon, pre-lanzamiento) — el propio hallazgo lo señala como el punto
+(project-sprint, pre-lanzamiento) — el propio hallazgo lo señala como el punto
 que hace esto seguro de resolver ahora sin plan de compatibilidad. Efecto
 hacia adelante únicamente: no puede identificar retroactivamente datos que
 nunca tuvieron el campo. 2 tests nuevos en `test_authority_seal.py`: mover

@@ -1,6 +1,6 @@
 """Zaynor's MCP client for VIGÍA's bridge — the local, Ollama-only
 replacement for what VIGÍA's own docs call "Mode 2" (there, a Claude Code
-session drives the same bridge over the Anthropic API; the hackathon rules
+session drives the same bridge over the Anthropic API; the project-sprint rules
 forbid any non-local AI in the shipped product, so Zaynor drives it itself
 instead, backed by Ollama for `reason_with_llm` and needing no LLM at all
 for the deterministic tools).
@@ -52,7 +52,7 @@ class VigiaMCPError(RuntimeError):
 # Red-team round 7 (RT-05, per Codex's fuller report): these are set/cleared
 # deliberately, in this order, to guarantee the bridge subprocess never gets
 # a cloud AI backend or an evidence directory other than the one this
-# config names — the hackathon's local-only-AI rule and the case-boundary
+# config names — the project-sprint's local-only-AI rule and the case-boundary
 # guarantee both depend on it. `extra_env` used to apply after them
 # unconditionally, so a config built from anything other than fully-trusted
 # code (a future config loader, a value threaded through from user input)

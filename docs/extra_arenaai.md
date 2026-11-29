@@ -1,6 +1,6 @@
-# Zaynor — product position and hackathon proof
+# Zaynor — product position and project-sprint proof
 
-**Status:** current product framing for Hackathon CyberAr 2026. This document
+**Status:** current product framing for project-sprint CyberAr 2026. This document
 records the intended product boundary, the demonstration argument, and the
 claims that the README must make consistently. It is not a replacement for
 `AGENTS.md`, `docs/proposal.en.md`, or the implementation plan.
@@ -27,7 +27,7 @@ MALICE | ABSTAIN | UNKNOWN | BENIGN | SUSPICION
 
 The quadripartite mathematical engine is an existing technical capability in
 the VIGÍA lineage. Its internal mechanics and detailed score semantics belong
-to the later technical explanation; the hackathon README should first make the
+to the later technical explanation; the project-sprint README should first make the
 product boundary and the evidence/AI separation understandable.
 
 ## The real problem
@@ -211,7 +211,7 @@ claim of perfect attack detection on a small synthetic dataset.
 
 ## Adoption path
 
-The hackathon fixture can later be replaced by authorized exports from an EDR,
+The project-sprint fixture can later be replaced by authorized exports from an EDR,
 SIEM, journald, ticketing system, or other approved collection process. The
 case-freeze boundary, deterministic authority model, local chat, and report
 contract remain the same. New connectors add evidence formats; they do not
@@ -234,5 +234,5 @@ file is the product-facing decision record that resolves their presentation:
 - the public README uses the five labels requested by the team.
 
 The README should be read together with `AGENTS.md` for the non-negotiable
-VIGÍA and deterministic/LLM boundaries, and with the hackathon source
-material under `docs/hackathon/` for the event's constraints.
+VIGÍA and deterministic/LLM boundaries, and with the project-sprint source
+material under `docs/project-sprint/` for the event's constraints.

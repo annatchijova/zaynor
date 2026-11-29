@@ -60,7 +60,7 @@ mensaje de chat de ZAYNOR es `{"case_id": ..., "question": ...}` (o su
 equivalente en texto plano), no un caso completo.
 
 **Ollama:** en vez de adaptar `vigia_ask.sh` (hardcodeo de ruta + modelo fijo,
-sin el enforcement local-only que exige el hackathon), se usó el
+sin el enforcement local-only que exige el project-sprint), se usó el
 `OllamaClient` propio de ZAYNOR (`agents/ollama_client.py`), que ya rechaza
 cualquier host no-local en `__post_init__`. Ya existía y ya cumplía la regla
 "OBLIGATORIO: solo IA local" mejor que el script de VIGÍA.
