@@ -34,3 +34,4 @@ results/
 
 # Local evidence captures may contain sensitive forensic artifacts.
 evidence/
+build/
